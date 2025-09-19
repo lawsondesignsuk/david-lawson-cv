@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.certificate {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+i {
+    width: 15px;
+    height: 15px;
+    margin-right: 5px;
+}
+
+.cv-container {
+    display: flex;
+    width: 100%;
+}
+
+.sidebar {
+    background-color: #012a4a;
+    color: white;
+    padding: 35px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-picture {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-picture img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: solid #00b4d8 2px;
+}
+
+.certification-badge img {
+    margin-top: 10px;
+    border: none;
+
+}
+
+.contact-info, .skills {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.contact-info h2, .skills h2 {
+    font-size: 20px;
+    border-bottom: 2px solid #00b4d8;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.contact-info p, .skills ul li {
+    font-size: 15px;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.main-content {
+    padding: 35px;
+    width: 70%;
+}
+
+header {
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-bottom: 20px;
+    display: inline-block;
+    background-color: whitesmoke;
+    width: 100%;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.divider {
+    border-bottom: red solid 3px;
+    text-align: center;
+    padding: 8px;
+    justify-content: center;
+    display: grid;
+    align-items: center;
+    width: 170px;
+    margin: auto;
+}
+
+header .subtitle {
+    font-size: 18px;
+    color: #555;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+section h2 {
+    font-size: 20px;
+    color: #012a4a;
+    border-bottom: 2px solid red;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+section p, section ul li {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li strong {
+    color: #012a4a;
+}
